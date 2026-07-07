@@ -385,6 +385,20 @@ footer a:hover{color:var(--accent);}
 .field-stack input:focus{outline:none;border-color:#C1693E}
 .field-stack button{width:100%;padding:13px 14px;border:none;border-radius:8px;background:#C1693E;color:#fff;font-family:'Heebo',sans-serif;font-size:15px;font-weight:600;cursor:pointer;margin-top:2px}
 .field-stack button:hover{background:#a55632}
+
+.community-card{display:flex;align-items:center;gap:32px;background:#fff;border:1px solid #e6dcc8;border-radius:20px;padding:36px 40px;box-shadow:0 2px 12px rgba(60,40,20,0.04)}
+.community-icon{flex-shrink:0;width:72px;height:72px;border-radius:20px;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(37,211,102,0.28)}
+.community-content{flex:1;text-align:right}
+.community-content h2{margin:8px 0 12px;font-size:26px;line-height:1.3}
+.community-sub{color:#6b5b47;font-size:15px;line-height:1.7;margin:0 0 20px}
+.community-btn{display:inline-flex;align-items:center;background:#25D366;color:#fff;padding:14px 28px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;font-family:'Heebo',sans-serif;transition:background 0.15s,transform 0.15s;box-shadow:0 4px 14px rgba(37,211,102,0.28)}
+.community-btn:hover{background:#1fb855;transform:translateY(-1px)}
+.community-micro{margin-top:14px;font-size:13px;color:#8b7a63;display:flex;align-items:center;gap:6px}
+@media(max-width:780px){
+  .community-card{flex-direction:column;text-align:center;padding:28px 24px;gap:20px}
+  .community-content{text-align:center}
+  .community-content h2{font-size:22px}
+}
 </style>
 </head>
 <body>
@@ -493,6 +507,30 @@ footer a:hover{color:var(--accent);}
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <section class="section bordered" id="community">
+    <div class="wrap">
+      <div class="community-card">
+        <div class="community-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="42" height="42" fill="#fff">
+            <path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.54 1.75 6.52L3 29l6.65-1.74A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.62 18.36c-.32.9-1.87 1.72-2.6 1.83-.66.1-1.5.14-2.42-.15-.56-.18-1.28-.42-2.2-.82-3.88-1.67-6.4-5.58-6.6-5.84-.2-.26-1.57-2.08-1.57-3.97s.99-2.82 1.34-3.2c.35-.38.77-.48 1.02-.48.26 0 .51 0 .73.01.24.01.55-.09.86.66.32.77 1.09 2.66 1.19 2.86.1.19.16.42.03.68-.13.26-.19.42-.38.65-.19.22-.4.5-.57.67-.19.19-.39.4-.17.78.22.38.99 1.63 2.12 2.64 1.46 1.3 2.69 1.7 3.07 1.9.38.19.6.16.83-.1.22-.26.95-1.11 1.21-1.5.26-.38.51-.32.86-.19.35.13 2.24 1.06 2.62 1.25.38.19.63.28.73.44.09.16.09.9-.23 1.79z"/>
+          </svg>
+        </div>
+        <div class="community-content">
+          <span class="s-label">קהילה פתוחה</span>
+          <h2>הצטרף לקהילת <span class="accent">דרך חדשה</span> בוואטסאפ</h2>
+          <p class="community-sub">קבוצה חינמית של אנשים שבונים חנויות דרופשיפינג עם AI. שאלות, תובנות, עדכונים על כלים חדשים, ותמיכה יומיומית מהקהילה.</p>
+          <a href="https://chat.whatsapp.com/Emt9eOg9gkdIuw42fnyIxf" target="_blank" rel="noopener" class="community-btn">
+            <svg viewBox="0 0 32 32" width="20" height="20" fill="#fff" style="margin-inline-start:8px;vertical-align:-4px;">
+              <path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.54 1.75 6.52L3 29l6.65-1.74A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.62 18.36c-.32.9-1.87 1.72-2.6 1.83-.66.1-1.5.14-2.42-.15-.56-.18-1.28-.42-2.2-.82-3.88-1.67-6.4-5.58-6.6-5.84-.2-.26-1.57-2.08-1.57-3.97s.99-2.82 1.34-3.2c.35-.38.77-.48 1.02-.48.26 0 .51 0 .73.01.24.01.55-.09.86.66.32.77 1.09 2.66 1.19 2.86.1.19.16.42.03.68-.13.26-.19.42-.38.65-.19.22-.4.5-.57.67-.19.19-.39.4-.17.78.22.38.99 1.63 2.12 2.64 1.46 1.3 2.69 1.7 3.07 1.9.38.19.6.16.83-.1.22-.26.95-1.11 1.21-1.5.26-.38.51-.32.86-.19.35.13 2.24 1.06 2.62 1.25.38.19.63.28.73.44.09.16.09.9-.23 1.79z"/>
+            </svg>
+            הצטרפות לקהילה בוואטסאפ
+          </a>
+          <div class="community-micro"><span class="dot-green"></span> חינם לחלוטין. בלי ספאם. יציאה בכל עת.</div>
+        </div>
       </div>
     </div>
   </section>
